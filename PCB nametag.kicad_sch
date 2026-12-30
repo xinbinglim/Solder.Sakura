@@ -1604,7 +1604,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "3V"
 			(at 90.17 55.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1719,7 +1719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "47"
 			(at 53.34 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1801,7 +1801,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "47"
 			(at 66.04 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1883,7 +1883,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "47"
 			(at 43.18 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1965,7 +1965,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "47"
 			(at 24.13 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2140,7 +2140,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "47"
 			(at 33.02 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2315,7 +2315,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "18k"
 			(at 81.28 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2397,7 +2397,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_Photo"
+		(property "Value" "100k"
 			(at 81.28 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
